@@ -1,13 +1,32 @@
 ### Hi, I'm Nida! 👋
 
-Welcome to my GitHub space! I'm a software engineer from Hyderabad.   
-Passionate about DSA 🧩and backend development 🛠️.
+Welcome to my GitHub space! I'm a Python Developer + GenAI from Hyderabad.   
+I build scalable backends 🛠️ and I'm now building AI agents that actually do things 🤖.
 
 
 💡 Quick Bits:   
-Love solving problems and learning new things.   
-Into Java, Spring Boot, and AWS.   
+💼 Python Developer + GenAI at Infosys; previously 3 years as a Software Developer at Kyndryl.   
+🛠️ I build scalable backends with Python, Django, FastAPI, PostgreSQL, Kafka and Elasticsearch.   
+🤖 Now going deep into Generative AI: RAG, AI agents, LangChain / LangGraph and MCP.   
+☁️ AWS Certified Solutions Architect – Associate · Microsoft Azure AZ-700 certified.   
+🌐 More about me on my [portfolio](https://nidakhanam.github.io/).   
 Always up for a good tech chat!  
+
+
+🚀 Projects:   
+
+**⭐ Featured: DocuMind**: agentic document intelligence that gives cited, verified answers from business PDFs (invoices, contracts, policies). Agentic RAG with LangGraph, hybrid BM25 + vector retrieval, invoice extraction with human-in-the-loop review, and guardrails for PII and prompt injection.   
+`Python` `LangGraph` `Gemini` `ChromaDB` `FastAPI` `Streamlit`. Details on my [portfolio](https://nidakhanam.github.io/).
+
+| Project | What it does | Tech |
+|---------|--------------|------|
+| [Spring Boot Chat App](https://github.com/nidakhanam/Spring-Boot-Chat-App) | Real-time group chat over WebSockets (STOMP) with join/leave events | Java 21, Spring Boot 3, WebSocket |
+| [Employee Management System](https://github.com/nidakhanam/EmployeeManagementSystem) | REST API to add, find, update and delete employees | Java, Spring Boot, Spring Data JPA, MySQL |
+| [Student Management System](https://github.com/nidakhanam/NodeJs_CRUD) | CRUD API for student records with JWT login, schema validation and CSV upload | Node.js, Express, MySQL, JWT |
+| [The Movie Cinema](https://github.com/nidakhanam/The-Movie-Cinema) | Movie recommender with details from the TMDB API and sentiment analysis of user reviews | Python, Flask, scikit-learn, NLTK |
+| [Coffee Shop Website](https://github.com/nidakhanam/coffee-website) | Responsive coffee shop landing page | HTML, CSS, JavaScript |
+
+🧩 Problem solving: [DSA Sheet](https://github.com/nidakhanam/DSA-Sheet) · [Dynamic Programming](https://github.com/nidakhanam/Dynamic-Programming) · [LeetCode](https://leetcode.com/nida_khanam/)
 
 
 🤝 Connect with Me:   
