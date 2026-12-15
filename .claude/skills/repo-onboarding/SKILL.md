@@ -86,6 +86,9 @@ Before finishing, check:
 - Every command in "Run it locally" appears in a manifest, Makefile, script,
   CI file, or README. Otherwise mark it `(unverified)`.
 - Every file path you cite exists (`ls`/`test -e`).
+- Every line number you cite came from `grep -n`, `cat -n` or `sed -n` output,
+  not from memory. Spot-check manifest line numbers in particular, which are
+  easy to get wrong.
 - The glossary covers each acronym and project-specific term used.
 - The "First tasks" are real: link existing issues labelled
   `good first issue` if `gh` access works, else suggest small concrete tasks
