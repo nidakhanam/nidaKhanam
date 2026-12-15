@@ -73,7 +73,7 @@ printf '%s\n' "$FILES" | grep -Ei '(^|/)(tests?|__tests__|spec|e2e)/|[._-](test|
   | sort | uniq -c | sort -rn | head -15
 
 section "TODO / FIXME / HACK hotspots (top files)"
-printf '%s\n' "$FILES" | grep -vE '\.(lock|min\.js|map|svg|png|jpg)$' | head -5000 \
+printf '%s\n' "$FILES" | grep -vE '\.(lock|min\.js|map|svg|png|jpg)$' | grep -v 'skills/repo-onboarding/' | head -5000 \
   | tr '\n' '\0' | xargs -0 grep -IcE '\b(TODO|FIXME|HACK|XXX)\b' 2>/dev/null \
   | grep -v ':0$' | sort -t: -k2 -rn | head -10
 
