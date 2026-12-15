@@ -5,8 +5,11 @@ Passionate about DSA 🧩and backend development 🛠️.
 
 
 💡 Quick Bits:   
-Love solving problems and learning new things.   
-Into Java, Spring Boot, and AWS.   
+💼 Python Developer + GenAI at Infosys; previously 3 years as a Software Developer at Kyndryl.   
+🛠️ I build scalable backends with Python, Django, FastAPI, PostgreSQL, Kafka and Elasticsearch.   
+🤖 Now going deep into Generative AI: RAG, AI agents, LangChain / LangGraph and MCP.   
+☁️ AWS Certified Solutions Architect – Associate · Microsoft Azure AZ-700 certified.   
+🌐 More about me on my [portfolio](https://nidakhanam.github.io/).   
 Always up for a good tech chat!  
 
 
