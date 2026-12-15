@@ -1,7 +1,7 @@
 ### Hi, I'm Nida! 👋
 
-Welcome to my GitHub space! I'm a software engineer from Hyderabad.   
-Passionate about DSA 🧩and backend development 🛠️.
+Welcome to my GitHub space! I'm a Python Developer + GenAI from Hyderabad.   
+I build scalable backends 🛠️ and I'm now building AI agents that actually do things 🤖.
 
 
 💡 Quick Bits:   
